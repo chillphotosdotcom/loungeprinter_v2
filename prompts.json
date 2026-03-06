@@ -1,0 +1,188 @@
+{
+  "NOTICE": [
+    {
+      "text": "✨ NOTICE ✨\nNothing appears misaligned.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ NOTICE ✨\nProceed as you are.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ NOTICE ✨\nComfortable is correct.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ NOTICE ✨\nNothing to fix.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ NOTICE ✨\nConsciousness stabilizing.",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "text": "✨ NOTICE ✨\nAll conditions acceptable.",
+      "tags": [
+        "midday"
+      ]
+    },
+    {
+      "text": "✨ NOTICE ✨\nNothing missing. Nothing urgent.",
+      "tags": [
+        "midday"
+      ]
+    },
+    {
+      "text": "✨ NOTICE ✨\nProceed accordingly.",
+      "tags": [
+        "late"
+      ]
+    },
+    {
+      "text": "✨ NOTICE ✨\nYes.\n\nExactly this.",
+      "tags": [
+        "evening",
+        "late"
+      ]
+    }
+  ],
+  "OBSERVATION": [
+    {
+      "text": "✨ OBSERVATION ✨\nReality remains cooperative.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ OBSERVATION ✨\nEvents continue appropriately.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ OBSERVATION ✨\nMomentum feels adequate.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ OBSERVATION ✨\nThis sequence of events is plausible.",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "text": "✨ OBSERVATION ✨\nUnderstanding may already be occurring.",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "text": "✨ OBSERVATION ✨\nNothing appears remotely accidental.",
+      "tags": [
+        "late"
+      ]
+    }
+  ],
+  "STATUS": [
+    {
+      "text": "✨ STATUS ✨\nVibes: Holding.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ STATUS ✨\nTrajectory: Acceptable.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ STATUS ✨\nConditions: Stable.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ STATUS ✨\nAtmosphere: Responsive.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ STATUS ✨\nClarity Levels: Pending.",
+      "tags": [
+        "morning"
+      ]
+    },
+    {
+      "text": "✨ STATUS ✨\nDecision Quality: Variable.",
+      "tags": [
+        "late"
+      ]
+    }
+  ],
+  "UPDATE": [
+    {
+      "text": "✨ UPDATE ✨\nMomentum maintained.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ UPDATE ✨\nNothing appears concerning.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ UPDATE ✨\nProceed accordingly.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ UPDATE ✨\nReality rarely needs commentary.",
+      "tags": [
+        "evening"
+      ]
+    }
+  ],
+  "PRESENCE": [
+    {
+      "text": "✨ PRESENCE ✨\nThis moment is sufficient.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ PRESENCE ✨\nNothing is missing.",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "✨ PRESENCE ✨\nThere is nowhere else to be.",
+      "tags": [
+        "midday",
+        "evening"
+      ]
+    },
+    {
+      "text": "✨ PRESENCE ✨\nNo improvement necessary.",
+      "tags": [
+        "all"
+      ]
+    }
+  ]
+}

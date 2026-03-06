@@ -1,0 +1,13 @@
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;margin:0;background:#05060a;color:#f5f5f7}
+.wrap{max-width:520px;margin:24px auto;padding:0 16px}
+h1{font-size:22px;margin:0 0 16px}
+h2{font-size:16px;margin:0 0 10px}
+.card{background:#11151f;border:1px solid #262a36;border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 18px 40px rgba(0,0,0,0.55)}
+.btn{width:100%;padding:14px 16px;font-size:18px;border-radius:14px;border:1px solid #3a3f52;background:#1e2230;color:#f5f5f7}
+.btn:active{transform:scale(0.99);background:#171b28}
+.danger{border-color:#f26a6a;background:#2a1518}
+textarea,input{width:100%;padding:12px;font-size:16px;border-radius:12px;border:1px solid #2a2f3c;margin-top:10px;box-sizing:border-box;background:#05060a;color:#f5f5f7}
+.hint{color:#a0a4b8;font-size:12px;margin-top:6px}
+a{color:#4ea8ff}
+ul{margin:8px 0 0 18px}
+pre{font-size:12px; line-height:1.35; background:#0b0f18; border:1px solid #262a36; padding:10px; border-radius:10px;}

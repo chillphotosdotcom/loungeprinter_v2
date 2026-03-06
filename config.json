@@ -1,0 +1,128 @@
+{
+  "printer": {
+    "ip": "192.168.1.205",
+    "port": 9100,
+    "image_width_px": 512
+  },
+  "discovery": {
+    "enabled": true,
+    "port": 9100,
+    "connect_timeout_ms": 250,
+    "max_workers": 128,
+    "rescan_cooldown_seconds": 30
+  },
+  "limits": {
+    "cooldown_seconds": 60,
+    "queue_max": 200,
+    "max_upload_mb": 10,
+    "banner_max_chars_peak": 3000,
+    "novel_volume_chars": 12000,
+    "novel_volume_chars_peak": 6000
+  },
+  "time_windows": [
+    {
+      "name": "morning",
+      "start": "08:00",
+      "end": "11:00"
+    },
+    {
+      "name": "midday",
+      "start": "11:00",
+      "end": "14:20"
+    },
+    {
+      "name": "afternoon",
+      "start": "15:00",
+      "end": "19:00"
+    },
+    {
+      "name": "evening",
+      "start": "20:00",
+      "end": "22:00"
+    },
+    {
+      "name": "late",
+      "start": "22:00",
+      "end": "02:00"
+    }
+  ],
+  "allowed_buckets": {
+    "morning": [
+      "STATUS",
+      "NOTICE",
+      "OBSERVATION"
+    ],
+    "midday": [
+      "PRESENCE",
+      "NOTICE",
+      "OBSERVATION"
+    ],
+    "afternoon": [
+      "NOTICE",
+      "STATUS",
+      "OBSERVATION",
+      "UPDATE",
+      "PRESENCE"
+    ],
+    "evening": [
+      "OBSERVATION",
+      "PRESENCE",
+      "UPDATE",
+      "NOTICE"
+    ],
+    "late": [
+      "NOTICE",
+      "STATUS",
+      "OBSERVATION",
+      "UPDATE",
+      "PRESENCE"
+    ],
+    "bridge": [
+      "NOTICE",
+      "OBSERVATION",
+      "PRESENCE",
+      "STATUS"
+    ]
+  },
+  "weights": {
+    "morning": {
+      "STATUS": 35,
+      "NOTICE": 35,
+      "OBSERVATION": 30
+    },
+    "midday": {
+      "PRESENCE": 50,
+      "NOTICE": 30,
+      "OBSERVATION": 20
+    },
+    "afternoon": {
+      "NOTICE": 30,
+      "STATUS": 25,
+      "OBSERVATION": 20,
+      "UPDATE": 15,
+      "PRESENCE": 10
+    },
+    "evening": {
+      "OBSERVATION": 40,
+      "PRESENCE": 25,
+      "UPDATE": 20,
+      "NOTICE": 15
+    },
+    "late": {
+      "NOTICE": 25,
+      "STATUS": 20,
+      "OBSERVATION": 25,
+      "UPDATE": 15,
+      "PRESENCE": 15
+    },
+    "bridge": {
+      "NOTICE": 35,
+      "OBSERVATION": 30,
+      "PRESENCE": 20,
+      "STATUS": 15
+    }
+  },
+  "admin": {
+    "pin": "1234"
+  }
+}

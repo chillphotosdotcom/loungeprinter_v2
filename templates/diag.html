@@ -1,0 +1,49 @@
+<!doctype html>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Diagnostics</title>
+<link rel="stylesheet" href="/static/style.css">
+<div class="wrap">
+  <h1>Diagnostics</h1>
+
+  <div class="card">
+    <div class="hint">This page is for setup and troubleshooting. The main experience stays clean.</div>
+  </div>
+
+  <div class="card">
+    <h2>Server</h2>
+    <div><b>Hostname:</b> {{ d.server.hostname }}</div>
+    <div><b>Time:</b> {{ d.server.time }}</div>
+    <div style="margin-top:8px;"><b>IPv4:</b></div>
+    <ul>
+      {% for ip in d.server.ipv4 %}
+        <li>{{ ip }}:8080</li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Printer</h2>
+    <div><b>Target:</b> {{ d.printer.ip }}:{{ d.printer.port }}</div>
+    <div><b>Reachable:</b> {{ "YES" if d.printer.reachable else "NO" }}</div>
+  </div>
+
+  <div class="card">
+    <h2>App</h2>
+    <div><b>Queue:</b> {{ d.app.queue }}</div>
+    <div><b>Paused:</b> {{ d.app.paused }}</div>
+    <div><b>Peak Mode:</b> {{ d.app.peak_mode }}</div>
+    <div><b>Cooldown:</b> {{ d.app.cooldown_seconds }}s</div>
+    <div><b>Image Width:</b> {{ d.app.image_width_px }}px</div>
+    {% if d.app.last_print_error %}
+      <div style="margin-top:10px;"><b>Last Print Error:</b></div>
+      <pre style="white-space:pre-wrap; margin:0;">{{ d.app.last_print_error }}</pre>
+      <div class="hint">Timestamp: {{ d.app.last_print_error_ts }}</div>
+    {% else %}
+      <div class="hint" style="margin-top:10px;">No print errors recorded in this session.</div>
+    {% endif %}
+  </div>
+
+  <div class="card">
+    <a href="/">Back</a> · <a href="/admin">Admin</a>
+  </div>
+</div>

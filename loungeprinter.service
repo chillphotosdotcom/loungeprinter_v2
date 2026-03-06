@@ -1,0 +1,11 @@
+[Unit]
+Description=Lounge Printer Web App
+After=network.target
+
+[Service]
+WorkingDirectory=/home/pi/loungeprinter
+ExecStart=/usr/bin/python3 /home/pi/loungeprinter/app.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

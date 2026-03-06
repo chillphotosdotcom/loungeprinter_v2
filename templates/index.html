@@ -1,0 +1,57 @@
+<!doctype html>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lounge Printer</title>
+<link rel="stylesheet" href="/static/style.css">
+<div class="wrap">
+  <h1>Lounge Printer</h1>
+
+  <div class="card">
+    <form action="/one_more" method="post">
+      <button class="btn" type="submit">One More</button>
+      <div class="hint">Instant print. No input.</div>
+    </form>
+  </div>
+
+  <div class="card">
+    <form action="/print_text" method="post">
+      <button class="btn" type="submit">Print a Message</button>
+      <textarea name="text" rows="3" placeholder="Write anything."></textarea>
+    </form>
+  </div>
+
+  <div class="card">
+    <form action="/print_image" method="post" enctype="multipart/form-data">
+      <button class="btn" type="submit">Print an Image</button>
+      <input type="file" name="img" accept="image/*" required>
+    </form>
+  </div>
+
+  <div class="card">
+    <form action="/print_image_text" method="post" enctype="multipart/form-data">
+      <button class="btn" type="submit">Image + Message</button>
+      <input type="file" name="img" accept="image/*" required>
+      <textarea name="text" rows="2" placeholder="Optional line."></textarea>
+    </form>
+  </div>
+
+  <div class="card">
+    <h2>Long Read</h2>
+    <form action="/novel" method="post">
+      <input name="title" placeholder="Title (optional)">
+      <input name="author" placeholder="Author (optional)">
+      <textarea name="text" rows="6" placeholder="Paste text."></textarea>
+      <button class="btn" type="submit">Print Volume 1</button>
+    </form>
+
+    <form action="/novel_continue" method="post" style="margin-top:10px;">
+      <input name="novel_id" placeholder="Novel ID (from URL after first print)">
+      <button class="btn" type="submit">Continue</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <b>Queue:</b> {{q}} job(s)
+    <div class="hint">Peak mode: {{ "ON" if peak else "OFF" }}</div>
+    <div class="hint"><a href="/admin">Admin</a> · <a href="/diag">Diagnostics</a></div>
+  </div>
+</div>

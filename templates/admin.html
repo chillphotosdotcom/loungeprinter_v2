@@ -1,0 +1,28 @@
+<!doctype html>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Admin</title>
+<link rel="stylesheet" href="/static/style.css">
+<div class="wrap">
+  <h1>Admin</h1>
+  <div class="card">
+    <div><b>Queue:</b> {{q}}</div>
+    <div><b>Paused:</b> {{state["paused"]}}</div>
+    <div><b>Peak Mode:</b> {{state["peak_mode"]}}</div>
+  </div>
+
+  <div class="card">
+    <form method="post">
+      <input name="pin" placeholder="PIN">
+      <button class="btn" name="action" value="test">Test Print</button>
+      <button class="btn" name="action" value="pause">Pause</button>
+      <button class="btn" name="action" value="resume">Resume</button>
+      <button class="btn" name="action" value="peak_on">Peak ON</button>
+      <button class="btn" name="action" value="peak_off">Peak OFF</button>
+      <button class="btn danger" name="action" value="clear">Clear Queue</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <a href="/">Back</a> · <a href="/diag">Diagnostics</a>
+  </div>
+</div>
